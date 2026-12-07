@@ -1,0 +1,37 @@
+.agentdocs/index.md
+  s_300f42282fc4ee::t_d8980f3c6da786 5
+.agentdocs/workflow/REQ-20261104135500-首场格斗垂直切片/20261207154115-十分钟模拟试玩.md
+  s_300f42282fc4ee::t_6aa2ca56ed76c6 1-58
+.agentdocs/workflow/REQ-20261104135500-首场格斗垂直切片/README.md
+  s_300f42282fc4ee::t_37fb4405a2fa7a 7,21,23,35-39,52-53
+.gitattributes
+  s_300f42282fc4ee::t_13e31652af28fe 1
+README.md
+  s_300f42282fc4ee::t_30b17c5604934b 11-23,82
+docs/qa/VALIDATION.md
+  s_300f42282fc4ee::t_1f15df58aa486d 5-6
+docs/qa/playtests/2026-12-07/focus.json
+  s_300f42282fc4ee::t_9dd738360c17e9 1-44
+docs/qa/playtests/2026-12-07/playtest-10min.mp4
+  s_300f42282fc4ee::t_52d4187ab5d9d3 1-3
+docs/qa/playtests/2026-12-07/supplement.json
+  s_300f42282fc4ee::t_104b7366475b53 1-117
+docs/qa/playtests/2026-12-07/trace.json
+  s_300f42282fc4ee::t_f71d9bd7ef40e6 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612060142.70",
+  "base_commit_sha": "8c498812e7102c1d297d0ffe4969e082b9c04929",
+  "prompts": {},
+  "sessions": {
+    "s_300f42282fc4ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a51f-4031-7fb1-8dc2-e16d0038398c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liaopengtaolpt_v <liaopengtaolpt_v@didiglobal.com>"
+    }
+  }
+}
