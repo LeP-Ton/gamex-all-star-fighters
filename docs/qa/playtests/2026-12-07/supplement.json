@@ -1,0 +1,117 @@
+{
+  "issues": [
+    {
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://127.0.0.1:4173/favicon.ico"
+    },
+    {
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://127.0.0.1:4173/favicon.ico"
+    }
+  ],
+  "lobby720": {
+    "box": {
+      "x": 965.53125,
+      "y": 757.5625,
+      "width": 239,
+      "height": 48
+    },
+    "viewport": 720
+  },
+  "escSeparate": {
+    "before": {
+      "u": "paused",
+      "f": 27,
+      "x": 360,
+      "hp": 1000
+    },
+    "paused": {
+      "u": "paused",
+      "f": 27,
+      "x": 360,
+      "hp": 1000
+    },
+    "after": {
+      "u": "playing",
+      "f": 27,
+      "x": 360,
+      "hp": 1000
+    }
+  },
+  "visibility": {
+    "preBlur": {
+      "u": "playing",
+      "f": 59,
+      "x": 410.4000000000002,
+      "hp": 1000
+    },
+    "inBackground": {
+      "u": "playing",
+      "f": 86,
+      "x": 561.6000000000008,
+      "hp": 1000
+    },
+    "stillPaused": {
+      "u": "playing",
+      "f": 113,
+      "x": 712.8000000000014,
+      "hp": 1000
+    },
+    "onReturn": {
+      "u": "playing",
+      "f": 124,
+      "x": 712.8000000000014,
+      "hp": 1000
+    },
+    "afterResume": {
+      "u": "playing",
+      "f": 142,
+      "x": 712.8000000000014,
+      "hp": 1000
+    }
+  },
+  "fullscreen": {
+    "supported": true,
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "left": 0
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "left": 0
+    },
+    "hud": {
+      "x": 51.1875,
+      "y": 43.1875,
+      "width": 1177.625,
+      "height": 66,
+      "top": 43.1875,
+      "right": 1228.8125,
+      "bottom": 109.1875,
+      "left": 51.1875
+    }
+  },
+  "mobile": {
+    "viewport": 390,
+    "doc": 390,
+    "stage": 360,
+    "touchActions": 0
+  },
+  "nameReload": "试玩路人甲"
+}

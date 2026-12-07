@@ -1,0 +1,44 @@
+{
+  "before": {
+    "state": "playing",
+    "frame": 32,
+    "x": 421.60000000000025,
+    "focus": true,
+    "visibility": "visible"
+  },
+  "afterTab": {
+    "state": "playing",
+    "frame": 65,
+    "x": 606.400000000001,
+    "focus": true,
+    "visibility": "visible"
+  },
+  "emulated": {
+    "state": "playing",
+    "frame": 84,
+    "x": 712.8000000000014,
+    "focus": true,
+    "visibility": "visible"
+  },
+  "syntheticBlur": {
+    "state": "paused",
+    "frame": 84,
+    "x": 712.8000000000014,
+    "focus": true,
+    "visibility": "visible"
+  },
+  "checkFrozen": {
+    "state": "paused",
+    "frame": 84,
+    "x": 712.8000000000014,
+    "focus": true,
+    "visibility": "visible"
+  },
+  "resume": {
+    "state": "playing",
+    "frame": 102,
+    "x": 712.8000000000014,
+    "focus": true,
+    "visibility": "visible"
+  }
+}
